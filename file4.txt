@@ -1,0 +1,2 @@
+Este e o exemplo de texto do ficheiro file4.txt
+
